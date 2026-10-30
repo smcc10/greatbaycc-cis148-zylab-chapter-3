@@ -1,3 +1,5 @@
+package lab3_18;
+
 import java.util.Scanner;
 
 public class LabProgram {
@@ -5,9 +7,17 @@ public class LabProgram {
       int seconds;
       int minutes;
       int hours;
-      
-      /* Type your code here. */
-      
+      int totalSeconds;
+
+      Scanner scnr = new Scanner(System.in);
+
+      seconds = scnr.nextInt();
+      minutes = scnr.nextInt();
+      hours = scnr.nextInt();
+
+      totalSeconds = seconds + (minutes * 60) + (hours * 3600);
+
+      System.out.println(totalSeconds);
       
    }
 }
